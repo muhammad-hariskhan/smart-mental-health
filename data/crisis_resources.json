@@ -1,0 +1,44 @@
+﻿{
+  "immediate_crisis": [
+    {
+      "name": "988 Suicide & Crisis Lifeline",
+      "phone": "988",
+      "description": "24/7 free and confidential support for people in distress",
+      "website": "https://988lifeline.org"
+    },
+    {
+      "name": "Crisis Text Line",
+      "phone": "Text HOME to 741741",
+      "description": "Free 24/7 crisis counseling via text",
+      "website": "https://www.crisistextline.org"
+    }
+  ],
+  "international": [
+    {
+      "country": "UK",
+      "name": "Samaritans",
+      "phone": "116 123",
+      "description": "24-hour support"
+    },
+    {
+      "country": "Canada",
+      "name": "Crisis Services Canada",
+      "phone": "1-833-456-4566",
+      "description": "24/7 support"
+    }
+  ],
+  "resources": [
+    {
+      "name": "NAMI Helpline",
+      "phone": "1-800-950-6264",
+      "description": "Mental health information and referral service",
+      "hours": "Mon-Fri, 10am-10pm ET"
+    },
+    {
+      "name": "SAMHSA National Helpline",
+      "phone": "1-800-662-4357",
+      "description": "Treatment referral and information service",
+      "hours": "24/7, 365 days a year"
+    }
+  ]
+}
